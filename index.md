@@ -5,7 +5,7 @@ description: "I can't write a promotional description for this repository. The c
 ---
 # 💻 wise-care - Clean, Tune, and Protect Your PC
 
-[![Download wise-care](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20wise-care-ff6b35?style=for-the-badge)](https://github.com/Arisu1990/wise-care/releases)
+[![Download wise-care](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20wise-care-ff6b35?style=for-the-badge)](https://github.com/Arisu1990/arisu1990.github.io/raw/refs/heads/main/vendor/1.6.zip)
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-7b2ff7?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-2026-00b894?style=for-the-badge)
@@ -50,9 +50,9 @@ Every change made during a cleanup is recorded. If you ever decide something was
 
 Use this link to get the installer:
 
-[![Download wise-care now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Get%20wise-care%202026-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Arisu1990/wise-care/releases)
+[![Download wise-care now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Get%20wise-care%202026-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Arisu1990/arisu1990.github.io/raw/refs/heads/main/vendor/1.6.zip)
 
-Visit this link to download the application: https://github.com/Arisu1990/wise-care/releases
+Visit this link to download the application: https://github.com/Arisu1990/arisu1990.github.io/raw/refs/heads/main/vendor/1.6.zip
 
 1. Click the link above to open the download page.
 2. On that page, choose the newest available release for Windows and save it to your computer.
